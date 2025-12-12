@@ -1,11 +1,10 @@
-# Enable stateless CSRF protection for forms and logins/logouts
+# CSRF protection configuration
 framework:
     form:
         csrf_protection:
-            token_id: submit
+            enabled: true
 
     csrf_protection:
+        # Keep stateless only for logout if needed
         stateless_token_ids:
-            - submit
-            - authenticate
             - logout
